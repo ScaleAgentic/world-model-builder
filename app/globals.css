@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Bricolage Grotesque", system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+html,
+body {
+  background-color: #05070c;
+  color: #d7dde8;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-image:
+    radial-gradient(900px 500px at 78% -8%, rgba(56, 224, 201, 0.10), transparent 60%),
+    radial-gradient(700px 480px at 8% 12%, rgba(76, 201, 240, 0.08), transparent 55%),
+    radial-gradient(600px 600px at 50% 120%, rgba(255, 179, 71, 0.05), transparent 60%);
+  background-attachment: fixed;
+}
+
+/* Subtle grain + grid texture */
+.bg-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.022) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.022) 1px, transparent 1px);
+  background-size: 44px 44px;
+}
+
+::selection {
+  background: rgba(56, 224, 201, 0.28);
+  color: #eafffb;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #070a11;
+}
+::-webkit-scrollbar-thumb {
+  background: #1b2433;
+  border-radius: 8px;
+  border: 2px solid #070a11;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #253344;
+}
+
+.glass {
+  background: linear-gradient(180deg, rgba(20, 27, 40, 0.72), rgba(10, 14, 22, 0.72));
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(10px);
+}
+
+.glass-strong {
+  background: linear-gradient(180deg, rgba(22, 30, 44, 0.92), rgba(9, 13, 21, 0.92));
+  border: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.hairline {
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.text-glow {
+  text-shadow: 0 0 24px rgba(56, 224, 201, 0.35);
+}
+
+.chip {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.scrollbar-thin::-webkit-scrollbar {
+  width: 6px;
+}
+
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(2400%); }
+}
